@@ -1,0 +1,34 @@
+domain_name = "yourtenant.onmicrosoft.com"
+
+user_password = "CHANGE_ME"
+
+users = {
+
+  raj = {
+    display_name = "Raj Kumar"
+    nickname     = "rajkumar"
+  }
+
+  john = {
+    display_name = "John Smith"
+    nickname     = "johnsmith"
+  }
+}
+
+groups = {
+
+  itadmins = {
+    display_name = "IT-Admins"
+    description  = "IT Administrator Security Group"
+  }
+
+  developers = {
+    display_name = "Developers"
+    description  = "Application Developers"
+  }
+}
+
+memberships = {
+  raj  = "itadmins"
+  john = "developers"
+}
